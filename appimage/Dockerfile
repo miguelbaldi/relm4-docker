@@ -1,5 +1,5 @@
-FROM fedora:42
-ARG RUST_VERSION=1.90.0
+FROM fedora:45
+ARG RUST_VERSION=stable
 ENV RUST_VERSION=$RUST_VERSION
 
 #RUN dnf groupinstall "C Development Tools and Libraries" -y
@@ -12,7 +12,7 @@ ENV PATH=/root/.cargo/bin:$PATH
 RUN rustup install ${RUST_VERSION}
 
 
-ENV APPIMAGE_VERSION=1.9.0
+ENV APPIMAGE_VERSION=1.9.1
 ENV APPIMAGE_EXTRACT_AND_RUN=1
 
 RUN cargo install cargo-appimage
