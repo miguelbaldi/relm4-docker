@@ -3,7 +3,7 @@ ARG RUST_VERSION=stable
 ENV RUST_VERSION=$RUST_VERSION
 
 #RUN dnf groupinstall "C Development Tools and Libraries" -y
-RUN dnf install rpm-build git gcc-c++ openssl-devel libgsasl-devel cmake gtk4-devel libadwaita-devel gtksourceview5-devel cyrus-sasl-devel cyrus-sasl cyrus-sasl-gssapi cyrus-sasl-plain squashfs-tools -y
+RUN dnf install rpm-build git gcc-c++ openssl-devel libgsasl-devel cmake gtk4-devel libadwaita-devel gtksourceview5-devel cyrus-sasl-devel cyrus-sasl cyrus-sasl-gssapi cyrus-sasl-plain squashfs-tools zsync -y
 
 RUN curl https://sh.rustup.rs -sSf | sh -s -- -y
 RUN . ~/.cargo/env
